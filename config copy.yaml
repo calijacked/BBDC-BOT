@@ -1,0 +1,40 @@
+# config
+
+# interval in minutes
+interval: 4
+
+# BBDC Login
+login:
+  username: ""
+  password: ""
+
+# preferred month and subject to book
+# Change subject to "3.2", "4.1" etc. once you pass the current one
+pref:
+  month: "202604"
+  subject: "3.1"
+
+# manually solve captchas?
+captcha:
+  login: True
+  booking: True
+
+enable_booking: True
+
+# Dates you specifically want to watch for — format: DD MMM YYYY
+# You'll get @mentioned the moment any of these dates have slots.
+# Leave empty [] to just use the default 7-day mention window.
+watch_dates:
+  - "06 Apr 2026"
+  - "08 Apr 2026"
+  - "09 Apr 2026"
+  - "10 Apr 2026"
+
+telegram:
+  enabled: True
+  token: ""
+  chat_id: ""
+
+discord:
+  enabled: True
+  webhook:  ""
